@@ -1,0 +1,552 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Raksha | Personal Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Apply saved theme before page displays -->
+    <script>
+        const savedTheme = localStorage.getItem("portfolioTheme") || "dark";
+        document.documentElement.setAttribute("data-theme", savedTheme);
+    </script>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header class="header">
+    <nav class="navbar">
+
+        <a href="#home" class="logo">Raksha<span>.</span></a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+
+            <button id="themeBtn" class="theme-btn"
+                aria-label="Switch to light theme">
+                <i class="fas fa-sun"></i>
+            </button>
+
+            <button id="menuBtn" class="menu-btn"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+
+        </div>
+
+    </nav>
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="welcome">
+            <i class="fas fa-circle"></i>
+            WELCOME TO MY PORTFOLIO
+        </span>
+
+        <p class="intro">HELLO, MY NAME IS</p>
+
+        <h1>Raksha <span>M</span></h1>
+
+        <h2>B.Tech Information Technology Student</h2>
+
+        <p class="hero-description">
+            I am an aspiring Full Stack Developer passionate about
+            Python programming, web development and innovative
+            technologies. I love learning new skills and transforming
+            creative ideas into meaningful digital experiences.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#projects" class="btn primary-btn">
+                Explore My Work <i class="fas fa-arrow-right"></i>
+            </a>
+
+            <a href="#contact" class="btn outline-btn">
+                Contact Me
+            </a>
+
+        </div>
+
+        <div class="social-links">
+
+            <a href="https://github.com/" target="_blank"
+               rel="noopener noreferrer" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+
+            <a href="https://linkedin.com/" target="_blank"
+               rel="noopener noreferrer" aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+
+            <a href="mailto:your-email@example.com"
+               aria-label="Email">
+                <i class="fas fa-envelope"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- PROFILE -->
+
+    <div class="hero-visual">
+
+        <div class="profile-card">
+
+            <div class="profile-circle">
+                <span>R</span>
+            </div>
+
+            <h3>Raksha M</h3>
+            <p>Information Technology Student</p>
+
+            <div class="profile-line"></div>
+
+            <div class="profile-tags">
+                <span>Python</span>
+                <span>Web Development</span>
+                <span>JavaScript</span>
+            </div>
+
+            <div class="profile-footer">
+                <span class="online-dot"></span>
+                Learning and Growing
+            </div>
+
+        </div>
+
+        <div class="floating-card">
+            <i class="fas fa-code"></i>
+            Developer in Progress
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+
+    <div class="section-heading">
+        <span>INTRODUCTION</span>
+        <h2>About <em>Me</em></h2>
+        <p>Discover more about my interests and ambitions.</p>
+    </div>
+
+    <div class="about-grid">
+
+        <div class="info-card">
+            <div class="card-icon teal">
+                <i class="fas fa-user-graduate"></i>
+            </div>
+            <h3>Who Am I?</h3>
+            <p>
+                I am Raksha, a B.Tech Information Technology student
+                interested in software development and emerging
+                technologies.
+            </p>
+        </div>
+
+        <div class="info-card">
+            <div class="card-icon purple">
+                <i class="fas fa-laptop-code"></i>
+            </div>
+            <h3>My Interests</h3>
+            <p>
+                I enjoy Python programming, Full Stack Web Development,
+                Artificial Intelligence and UI/UX design.
+            </p>
+        </div>
+
+        <div class="info-card">
+            <div class="card-icon orange">
+                <i class="fas fa-lightbulb"></i>
+            </div>
+            <h3>My Strengths</h3>
+            <p>
+                Problem solving, continuous learning, creativity,
+                teamwork and exploring new technologies.
+            </p>
+        </div>
+
+        <div class="info-card">
+            <div class="card-icon pink">
+                <i class="fas fa-bullseye"></i>
+            </div>
+            <h3>My Goal</h3>
+            <p>
+                To become a skilled software developer, gain practical
+                experience and build impactful technology solutions.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION -->
+
+<section class="section alternate" id="education">
+
+    <div class="section-heading">
+        <span>MY JOURNEY</span>
+        <h2>Education <em>Background</em></h2>
+        <p>My academic journey and qualifications.</p>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-card">
+
+            <div class="timeline-icon">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+
+            <div class="timeline-content">
+                <span class="date">2023 – 2028 (Expected)</span>
+                <h3>B.Tech Information Technology</h3>
+                <h4>Adhiparasakthi Engineering College</h4>
+                <p>Anna University</p>
+                <span class="status">Currently Pursuing</span>
+            </div>
+
+        </div>
+
+        <div class="timeline-card">
+
+            <div class="timeline-icon purple">
+                <i class="fas fa-school"></i>
+            </div>
+
+            <div class="timeline-content">
+                <span class="date">Higher Secondary Education</span>
+                <h3>Class XII</h3>
+                <h4>Subham Vidhyalaya Higher Secondary School</h4>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section class="section" id="skills">
+
+    <div class="section-heading">
+        <span>MY EXPERTISE</span>
+        <h2>Technical <em>Skills</em></h2>
+        <p>Technologies and tools I work with and explore.</p>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <i class="fab fa-html5 html"></i>
+            <h3>HTML5</h3>
+            <p>Web Structure</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fab fa-css3-alt css"></i>
+            <h3>CSS3</h3>
+            <p>Web Styling</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fab fa-js js"></i>
+            <h3>JavaScript</h3>
+            <p>Web Interactivity</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fab fa-python python"></i>
+            <h3>Python</h3>
+            <p>Programming</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fas fa-database database"></i>
+            <h3>SQL</h3>
+            <p>Database Management</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fab fa-git-alt git"></i>
+            <h3>Git & GitHub</h3>
+            <p>Version Control</p>
+        </div>
+
+    </div>
+
+    <div class="learning-box">
+        <h3>Currently Exploring</h3>
+        <div class="tags">
+            <span>Full Stack Development</span>
+            <span>React</span>
+            <span>FastAPI</span>
+            <span>Artificial Intelligence</span>
+            <span>UI/UX Design</span>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section class="section alternate" id="projects">
+
+    <div class="section-heading">
+        <span>MY WORK</span>
+        <h2>Featured <em>Projects</em></h2>
+        <p>Some of my academic and practical development projects.</p>
+    </div>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+
+            <div class="project-banner banner-one">
+                <i class="fas fa-shield-halved"></i>
+                <span>01</span>
+            </div>
+
+            <div class="project-content">
+                <small>WEB DEVELOPMENT</small>
+                <h3>SafeCampus</h3>
+
+                <p>
+                    A student safety portal concept for confidential
+                    incident reporting, complaint tracking and
+                    structured escalation.
+                </p>
+
+                <div class="project-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <a href="https://rakshamagendran.github.io/safe-sphere/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-btn">
+
+                    View Project
+                    <i class="fas fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+        </div>
+
+
+        <div class="project-card">
+
+            <div class="project-banner banner-two">
+                <i class="fas fa-train"></i>
+                <span>02</span>
+            </div>
+
+            <div class="project-content">
+                <small>AI & FULL STACK</small>
+                <h3>Railway Block Planner [process]</h3>
+
+                <p>
+                    An AI-powered planning concept to support railway
+                    maintenance scheduling and improve asset availability.
+                </p>
+
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>FastAPI</span>
+                    <span>React</span>
+                    <span>PostgreSQL</span>
+                </div>
+
+                <a href="#contact" class="project-link">
+                    Know More <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+        </div>
+
+
+        <div class="project-card">
+
+            <div class="project-banner banner-three">
+                <i class="fas fa-globe"></i>
+                <span>03</span>
+            </div>
+
+            <div class="project-content">
+                <small>PERSONAL PROJECT</small>
+                <h3>complaint portal</h3>
+
+                <p>
+                    A student complaint portal concept for confidential
+                    incident reporting, complaint tracking and
+                    structured escalation.
+                </p>
+
+                <div class="project-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <a href="https://rakshamagendran.github.io/complaint-portal/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-btn">
+
+                    View Project
+                    <i class="fas fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="section" id="contact">
+
+    <div class="section-heading">
+        <span>GET IN TOUCH</span>
+        <h2>Let's <em>Connect</em></h2>
+        <p>Have an idea, opportunity or project? Feel free to connect.</p>
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+            <h3>Let's work together!</h3>
+
+            <p>
+                I am open to learning opportunities, internships,
+                collaboration and exciting technology projects.
+            </p>
+
+            <a href="mailto:your-email@example.com" class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                    <h4>Email</h4>
+                    <p>rakshamagendran042006@gmailcom</p>
+                </div>
+            </a>
+
+            <a href="https://linkedin.com/" target="_blank"
+               rel="noopener noreferrer" class="contact-item">
+                <i class="fab fa-linkedin-in"></i>
+                <div>
+                    <h4>LinkedIn</h4>
+                    <p>Connect with me</p>
+                </div>
+            </a>
+
+            <a href="https://github.com/" target="_blank"
+               rel="noopener noreferrer" class="contact-item">
+                <i class="fab fa-github"></i>
+                <div>
+                    <h4>GitHub</h4>
+                    <p>Explore my projects</p>
+                </div>
+            </a>
+
+        </div>
+
+        <div class="contact-box">
+            <div class="contact-symbol">
+                <i class="fas fa-paper-plane"></i>
+            </div>
+
+            <h3>Have something in mind?</h3>
+
+            <p>
+                Let's exchange ideas and create something meaningful
+                through technology.
+            </p>
+
+            <a href="mailto:your-email@example.com" class="btn primary-btn">
+                Send an Email <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <a href="#home" class="logo">Raksha<span>.</span></a>
+
+    <p>Learning Today. Building Tomorrow.</p>
+
+    <div class="footer-socials">
+        <a href="https://github.com/Rakshamagendran" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/raksha-magendran-a663a2354" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+        </a>
+    </div>
+
+    <p class="copyright">
+        © <span id="year"></span> Raksha M. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
